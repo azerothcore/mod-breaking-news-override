@@ -3,6 +3,7 @@
  */
 
 #include "BreakingNews.h"
+#include "WorldSession.h"
 
 bool TryReadFile(std::string& path, std::string& bn_Result)
 {
